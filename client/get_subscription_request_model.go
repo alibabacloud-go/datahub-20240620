@@ -18,18 +18,24 @@ type iGetSubscriptionRequest interface {
 }
 
 type GetSubscriptionRequest struct {
+	// The project name.
+	//
 	// This parameter is required.
 	//
 	// example:
 	//
 	// test_project
 	ProjectName *string `json:"ProjectName,omitempty" xml:"ProjectName,omitempty"`
+	// The subscription ID.
+	//
 	// This parameter is required.
 	//
 	// example:
 	//
 	// 1764122860063VIIZ2
 	SubscriptionId *string `json:"SubscriptionId,omitempty" xml:"SubscriptionId,omitempty"`
+	// The topic name.
+	//
 	// This parameter is required.
 	//
 	// example:
